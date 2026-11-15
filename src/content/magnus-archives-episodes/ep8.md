@@ -3,7 +3,7 @@ type: "episode"
 title: "Burned Out"
 number: 8
 listenedOn: "January 1 1970"
-themes: ["fire"]
+themes: ["fire", "webs"]
 colour: "#d84f00"
 ---
 # Burned Out
@@ -17,3 +17,5 @@ S.G. is working on a house being renovated / rebuilt. The house seems to be haun
 ## Further notes
 
 08/11/2026 - A very clear cut example of the "Fire" theme, and also its first appearance.
+
+15/11/2026 - Also filed under "Webs", as the tree with spiders seems unrelated to the Fire elements. 

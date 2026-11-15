@@ -3,7 +3,7 @@ type: "episode"
 title: "Across the Street"
 number: 3
 listenedOn: "January 1 1970"
-themes: ["impersonation"]
+themes: ["strangers"]
 colour: "#a28c89"
 ---
 # Across the Street
@@ -17,3 +17,4 @@ S.G. stalks her fellow student who lives opposite her. He has a weird spiral tab
 ## Further notes
 
 30/10/2026 - This episode again seems relatively independent. I have filed it under "Impersonation" although I am not yet convinced that is a real theme.
+06/12/2026 - Recategorised to "Strangers", which replaces "Impersonation".
